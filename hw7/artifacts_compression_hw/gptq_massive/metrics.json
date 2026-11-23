@@ -1,0 +1,8 @@
+{
+  "quality": 0.37681869939271256,
+  "intent_accuracy": 0.5390625,
+  "slot_micro_f1": 0.2145748987854251,
+  "frame_exact_match": 0.12109375,
+  "valid_json_rate": 0.6953125,
+  "n": 256
+}
